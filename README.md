@@ -1,0 +1,2 @@
+# autobangumi-adapter
+LazyCat adapter for estrellaxd/auto_bangumi (Cloner 179ccb55a5a1ee4342ed694f411de1a7dcdb19b46b51a30e92e0662ab72a2b55)
