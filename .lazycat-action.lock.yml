@@ -6,7 +6,7 @@ source:
     revision: 84f93f64598d630c09f6fd705c79584fb9deb96d
     tag: 4.0.2
 fingerprint: sha256:df3719a42563684f3ce0d6a0f5e7f5594960a9368fcd77bae873755f0a0bae8a
-status: packaged
+status: submitted
 images:
     - id: web
       source_ref: docker.io/estrellaxd/auto_bangumi:4.0.2@sha256:9eb9dfc54660cdad4ccfd4c2b3c7fd363e1b60addabdadc9df16fee8d68d5ae3
@@ -192,3 +192,17 @@ reviews:
       created_at: 2026-12-25T19:18:42.047Z
       submitted_at: 2026-12-25T19:18:42.199549546Z
       checked_at: 2026-12-25T19:18:42.199550207Z
+    - id: 26487
+      source:
+        kind: git
+        version: 4.0.2
+        ref: refs/tags/4.0.2
+        revision: 84f93f64598d630c09f6fd705c79584fb9deb96d
+        tag: 4.0.2
+      fingerprint: sha256:df3719a42563684f3ce0d6a0f5e7f5594960a9368fcd77bae873755f0a0bae8a
+      application_version: 4.0.2
+      lpk_sha256: 398afd464516180e6fd58edb618083362f229ba6091093f0cca249b34ca30345
+      status: waiting
+      created_at: 2026-12-27T18:27:54.213Z
+      submitted_at: 2026-12-27T18:27:54.400359113Z
+      checked_at: 2026-12-27T18:27:54.400359514Z
