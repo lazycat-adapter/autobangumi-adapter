@@ -14,6 +14,10 @@ class AdapterContractTest(unittest.TestCase):
         for rel in required:
             self.assertTrue((ROOT / rel).is_file(), f"missing {rel}")
 
+    def test_run_script_is_executable(self) -> None:
+        mode = (ROOT / 'content/run.sh').stat().st_mode
+        self.assertTrue(mode & 0o111, f"content/run.sh must be executable (mode={oct(mode)})")
+
     def test_package_and_action_config(self) -> None:
         pkg = yaml.safe_load((ROOT / "package.yml").read_text(encoding="utf-8"))
         self.assertEqual(pkg.get("package"), 'cloud.lazycat.app.autobangumi')
