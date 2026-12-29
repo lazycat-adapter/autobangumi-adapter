@@ -6,7 +6,7 @@ source:
     revision: 84f93f64598d630c09f6fd705c79584fb9deb96d
     tag: 4.0.2
 fingerprint: sha256:df3719a42563684f3ce0d6a0f5e7f5594960a9368fcd77bae873755f0a0bae8a
-status: submitted
+status: packaged
 images:
     - id: web
       source_ref: docker.io/estrellaxd/auto_bangumi:4.0.2@sha256:9eb9dfc54660cdad4ccfd4c2b3c7fd363e1b60addabdadc9df16fee8d68d5ae3
@@ -14,8 +14,8 @@ images:
       runtime_ref: registry.lazycat.cloud/peter/estrellaxd/auto_bangumi:141355f8e92115e6
 application:
     package: cloud.lazycat.app.autobangumi
-    version: 4.0.3
-    lpk_sha256: 7278f41e921dcc56ac13c60893f54491d18120e193a24316b956ea7e6dc6d6ec
+    version: 4.0.4
+    lpk_sha256: afebf356de717924971928b1f5e60a169b3547573424bd48bfe6892418007b65
     changelog: |-
         Upstream 4.0.2
         # [4.0]
@@ -176,7 +176,7 @@ application:
         ### 清理
 
         - 删除 3.0 → 3.1、3.1 → 3.2 跨版本迁移、旧 JWT 与内存会话实现，以及约 70 处无调用方的代码；CI 新增死代码检查。
-packaged_at: 2026-12-28T07:32:15.67935054Z
+packaged_at: 2026-12-29T02:29:59.964820081Z
 reviews:
     - id: 26293
       source:
