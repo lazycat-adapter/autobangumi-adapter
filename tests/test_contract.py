@@ -10,13 +10,24 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class AdapterContractTest(unittest.TestCase):
     def test_required_files_exist(self) -> None:
-        required = ['package.yml', 'lzc-manifest.yml', 'lzc-build.yml', 'lazycat-action.yml', 'icon.png', 'content/run.sh']
+        required = [
+            'package.yml',
+            'lzc-manifest.yml',
+            'lzc-build.yml',
+            'lazycat-action.yml',
+            'icon.png',
+            'content/run.sh',
+            'content/migrate_pre_v33.py',
+        ]
         for rel in required:
             self.assertTrue((ROOT / rel).is_file(), f"missing {rel}")
 
     def test_run_script_is_executable(self) -> None:
-        mode = (ROOT / 'content/run.sh').stat().st_mode
-        self.assertTrue(mode & 0o111, f"content/run.sh must be executable (mode={oct(mode)})")
+        for rel in ('content/run.sh', 'content/migrate_pre_v33.py'):
+            mode = (ROOT / rel).stat().st_mode
+            self.assertTrue(mode & 0o111, f"{rel} must be executable (mode={oct(mode)})")
+        run_sh = (ROOT / 'content/run.sh').read_text(encoding='utf-8')
+        self.assertIn('migrate_pre_v33.py', run_sh)
 
     def test_package_and_action_config(self) -> None:
         pkg = yaml.safe_load((ROOT / "package.yml").read_text(encoding="utf-8"))
